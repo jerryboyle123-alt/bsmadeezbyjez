@@ -1,0 +1,525 @@
+<nav class="top" aria-label="Main">
+  <div class="in">
+    <a class="brand" href="/" data-sec="home">bsmadeez<span>byjez</span></a>
+    <a class="nl" href="/" data-sec="home">Home</a>
+    <a class="nl" href="/heating/" data-sec="heating">Heating</a>
+    <a class="nl" href="/water-services/" data-sec="water">Water Services</a>
+    <a class="nl" href="/ventilation/" data-sec="ventilation">Ventilation</a>
+    <a class="nl" href="/refrigeration/" data-sec="refrig">Refrigeration &amp; Heat Pumps</a>
+    <a class="nl" href="/data-centre/">Data Centres</a>
+    <a class="nl pro" href="/pro/" data-sec="pro" id="nav-pro">Pro</a>
+    <button id="install-btn" type="button">Install app</button>
+  </div>
+</nav>
+
+<main class="wrap" id="main">
+
+  <!-- HOME -->
+  <section class="section" id="section-home" aria-labelledby="home-h1">
+    <div class="hero grain">
+      <img src="/img/hero.jpg" width="2016" height="864" alt="Commercial building plant room at night: insulated heating pipework, valves and an air handling unit under amber work lights" fetchpriority="high" decoding="async">
+      <div class="scrim">
+        <p class="kicker">Building services engineering calculators</p>
+        <h1 id="home-h1">Heat loss, pipe and duct sizing, plant duty. Done properly, for free.</h1>
+        <p class="lede">Standard CIBSE methods, laid out so you can see every step. Method and source on every sheet, so you can check it against your own code before you rely on it.</p>
+        <div class="cta">
+          <a class="btn primary" href="/heating/" data-goto="heating">Start with heat loss</a>
+          <a class="btn ghost" href="#register">See all calculators</a>
+        </div>
+      </div>
+    </div>
+    <div class="titleblock">
+      <div><b>Designed by</b>A 4th year Energy Engineering student, Galway</div>
+      <div><b>Method basis</b>CIBSE Guides A, B, C, G &middot; TGD F/L &middot; BS EN 806-3 &middot; switchable per sheet</div>
+      <div><b>Units</b>Metric and imperial</div>
+    </div>
+
+    <div class="register" id="register">
+      <h2>Calculation register</h2>
+      <p>Pick a sheet. Every calculator shows its method and cites its source.</p>
+      <table class="reg-table">
+        <thead><tr><th>Sheet</th><th>Calculator</th><th class="meta">Method</th><th><span class="sr-only">Open</span></th></tr></thead>
+        <tbody>
+          <tr class="row"><td class="no"><a href="/heating/" data-goto="heating">01</a></td><td class="name"><a href="/heating/" data-goto="heating">Space heat loss<small>Fabric U·A·ΔT per element plus ventilation and infiltration. TGD L backstop check.</small></a></td><td class="meta"><a href="/heating/" data-goto="heating" tabindex="-1">Steady-state U·A·ΔT + ventilation. CIBSE Guide A, EN 12831 principles.</a></td><td class="go"><a href="/heating/" data-goto="heating" tabindex="-1" aria-hidden="true">&rarr;</a></td></tr>
+          <tr class="row"><td class="no"><a href="/water-services/" data-goto="water">02</a></td><td class="name"><a href="/water-services/" data-goto="water">Pipe sizing<small>Velocity and pressure drop for water, any bore, six materials. Loading-unit demand and sizing table.</small></a></td><td class="meta"><a href="/water-services/" data-goto="water" tabindex="-1">Darcy-Weisbach with Colebrook-White. CIBSE Guide C and G, BS 8558.</a></td><td class="go"><a href="/water-services/" data-goto="water" tabindex="-1" aria-hidden="true">&rarr;</a></td></tr>
+          <tr class="row"><td class="no"><a href="/ventilation/" data-goto="ventilation">03</a></td><td class="name"><a href="/ventilation/" data-goto="ventilation">Duct sizing<small>Circular, rectangular and flat oval. CO₂ build-up and AHU coil load alongside.</small></a></td><td class="meta"><a href="/ventilation/" data-goto="ventilation" tabindex="-1">Darcy-Weisbach, equal friction. CIBSE Guide B2 and C.</a></td><td class="go"><a href="/ventilation/" data-goto="ventilation" tabindex="-1" aria-hidden="true">&rarr;</a></td></tr>
+          <tr class="row"><td class="no"><a href="/refrigeration/" data-goto="refrig">04</a></td><td class="name"><a href="/refrigeration/" data-goto="refrig">Plant duty<small>Heat pump, AHU and chiller: load, electrical input, and matching Irish supplier ranges.</small></a></td><td class="meta"><a href="/refrigeration/" data-goto="refrig" tabindex="-1">COP / EER energy balance. Ecodesign minimums.</a></td><td class="go"><a href="/refrigeration/" data-goto="refrig" tabindex="-1" aria-hidden="true">&rarr;</a></td></tr>
+          <tr class="row"><td class="no"><a href="/data-centre/">05</a></td><td class="name"><a href="/data-centre/">Data centre designer<small>Hall layout, cooling per hall with N+1 / 2N, chilled water flow, welfare to Irish law, 3D walk-through.</small></a></td><td class="meta"><a href="/data-centre/" tabindex="-1">Energy balance. ASHRAE TC 9.9, TGD F, S.I. 299/2007.</a></td><td class="go"><a href="/data-centre/" tabindex="-1" aria-hidden="true">&rarr;</a></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="homefoot">
+      <div class="panel">
+        <h3>Why this exists</h3>
+        <p>The checks building services engineers run most often were never in one place. Now they are. Each one is the standard method, laid out so you can see exactly what it's doing.</p>
+      </div>
+      <div class="panel">
+        <h3>What's in Pro</h3>
+        <p>Every calculator stays free. Pro is a one-off &euro;10 for the parts you'd put in a design file:</p>
+        <ul>
+          <li>PDF calc sheets with project, reference, revision and engineer on the header</li>
+          <li>Install as an app, works offline on site</li>
+          <li>Your own defaults for roughness, U-values and velocity limits</li>
+        </ul>
+        <p style="margin-top:12px;"><a href="/pro/" data-goto="pro">See Pro &rarr;</a></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- HEATING -->
+  <section class="section" id="section-heating" aria-labelledby="heating-h1">
+    <ol class="crumbs" aria-label="Breadcrumb"><li><a href="/" data-goto="home">Home</a></li><li><a href="/heating/" aria-current="page">Heating</a></li></ol>
+    <header class="page grain">
+      <img src="/img/heating.jpg" width="2016" height="864" alt="Commercial condensing boiler cascade with brass and steel heating pipework, red isolation valves and temperature gauges" loading="eager" decoding="async">
+      <div class="txt">
+        <p class="eyebrow">Heating &middot; Sheet 01</p>
+        <h1 id="heating-h1">Space Heat Loss</h1>
+        <p class="sub">Fabric loss (U·A·ΔT per element) plus ventilation and infiltration loss, with the TGD L backstop check on every element.</p>
+      </div>
+    </header>
+
+    <div class="warnbox"><b>Note:</b> this is a steady-state fabric + ventilation loss (U·A·ΔT + 0.33·n·V·ΔT, after CIBSE Guide A and the principles of BS EN 12831-1). It is not the full EN 12831 method: it leaves out thermal bridging, temperature factors for unheated spaces, the ground-loss method and heat-up allowance. U-values shown are typical starting points - overwrite them with the actual build-up from your project specification or the Part L / TGD tables.</div>
+
+    <div class="panel">
+      <h2>Fabric loss</h2>
+      <div class="grid" style="margin-bottom:14px;">
+        <div class="field" style="grid-column:span 2;"><label for="ht-btype">Building type (sets the TGD L table)</label>
+          <select id="ht-btype">
+            <option value="dw" selected>Dwelling - TGD L 2022 (Dwellings), Table 1</option>
+            <option value="bod">Office, school, shop, other - TGD L 2022 (Buildings other than Dwellings), Table 1</option>
+          </select>
+        </div>
+      </div>
+      <table class="apptable" id="ht-elements">
+        <thead><tr><th>Element</th><th>U-value (W/m²K)</th><th>Area (m²)</th><th>Loss (W)</th><th>TGD L backstop</th></tr></thead>
+        <tbody id="ht-tbody"></tbody>
+      </table>
+      <p class="note" id="ht-unmatched" style="margin-top:8px;"></p>
+      <p class="note">The five standard elements are fixed - type the U-value and area for each. Backstops are the TGD L 2022 Table 1 maximum area-weighted average U-values (Um) for the building type you pick. Dwellings: pitched roof 0.16, flat roof 0.20, walls 0.18, floors 0.18, windows / doors / rooflights 1.4 W/m²K. Buildings other than dwellings: pitched roof 0.16, flat roof 0.20, walls 0.21, floors 0.21, windows / personnel doors / rooflights 1.65, curtain walling 1.8, vehicle and large doors 1.5 W/m²K. Underfloor heating: floor 0.15. Individual elements may be worse up to roof 0.3, wall / floor 0.6, openings 3.0 (both verified against the gov.ie PDFs).</p>
+    </div>
+
+    <div class="panel" id="ht-addpanel">
+      <h2>Add another element</h2>
+      <p class="note" style="margin-top:0;">Garage door, party wall, rooflight, conservatory glazing, exposed soffit - anything not in the list above. Name it, give it a U-value and an area, and it joins the table with its own loss and backstop check (matched on the words wall / roof / floor / window / door).</p>
+      <div class="grid">
+        <div class="field" style="grid-column:span 2;"><label for="ht-new-name">Element name</label><input type="text" id="ht-new-name" placeholder="e.g. Garage door"></div>
+        <div class="field"><label for="ht-new-u">U-value</label><input type="number" inputmode="decimal" id="ht-new-u" step="any" min="0" placeholder="1.8"><span class="unit-tag">W/m²K</span></div>
+        <div class="field"><label for="ht-new-a">Area</label><input type="number" inputmode="decimal" id="ht-new-a" step="any" min="0" placeholder="4.5"><span class="unit-tag">m²</span></div>
+      </div>
+      <button class="back" id="ht-addrow" type="button" style="margin-top:12px;">+ Add to fabric table</button>
+      <p class="note" id="ht-new-msg" aria-live="polite"></p>
+    </div>
+
+    <div class="panel">
+      <h2>Ventilation / infiltration loss</h2>
+      <div class="grid">
+        <div class="field"><label for="ht-volume">Room volume</label><input type="number" inputmode="decimal" id="ht-volume" value="50" step="any"><span class="unit-tag">m³</span></div>
+        <div class="field"><label for="ht-ach">Air changes/hour</label><input type="number" inputmode="decimal" id="ht-ach" value="1" step="any"></div>
+        <div class="field"><label for="ht-tint">Internal design temp</label><input type="number" inputmode="decimal" id="ht-tint" value="21" step="any"><span class="unit-tag">°C</span></div>
+        <div class="field"><label for="ht-text">External design temp</label><input type="number" inputmode="decimal" id="ht-text" value="-3" step="any"><span class="unit-tag">°C</span></div>
+      </div>
+    </div>
+
+    <div class="panel vizpanel" id="ht-vizpanel">
+      <div class="viz3d" id="ht-viz"></div>
+      <div class="verdict" id="ht-verdict"><span class="dot"></span><div class="vtext"><b id="ht-verdict-h">Fabric check</b><span id="ht-verdict-s"></span></div></div>
+      <ul class="fixes" id="ht-fixes" style="display:none;"></ul>
+    </div>
+    <div class="panel">
+      <div class="readout">
+        <div class="cell"><div class="k">Fabric loss</div><div class="v amber" id="ht-out-fabric">–</div></div>
+        <div class="cell"><div class="k">Ventilation loss</div><div class="v cyan" id="ht-out-vent">–</div></div>
+        <div class="cell"><div class="k">Total heat loss</div><div class="v" id="ht-out-total">–</div></div>
+      </div>
+    </div>
+    <p class="note"><b>Method:</b> Fabric: Σ(U×A×ΔT). Ventilation: 0.33 × ACH × Volume × ΔT (0.33 Wh/m³K ≈ ρ·c<sub>p</sub> of air). ΔT = internal − external design temp.</p>
+    <div class="panel upsell">
+      <span class="tag">Pro</span>
+      <h3 style="margin:8px 0 6px;">Calc sheet PDF for Heat Loss</h3>
+      <p class="note" style="margin:0 0 4px;">Pro turns this into a signed-off calc sheet: project, reference, revision and engineer on the header, all inputs and results, method and source. Save it to the design file.</p>
+      <a class="segbtn active" href="/pro/" data-goto="pro" style="margin-top:8px;">Unlock Pro - &euro;10 once</a>
+    </div>
+    <div class="refs">
+      <span class="lbl">Further reading (CIBSE)</span>
+      <a href="https://www.cibse.org/knowledge-research/knowledge-portal/guide-a-environmental-design-2015" target="_blank" rel="noopener">Guide A: Environmental Design — fabric performance &amp; heat loss methods</a>
+      <a href="https://www.cibse.org/knowledge-research/knowledge-portal/guide-b1-heating-2016/" target="_blank" rel="noopener">Guide B1: Heating — system design</a>
+    </div>
+    <p class="related">Next: <a href="/water-services/" data-goto="water">size the LTHW pipework</a> <a href="/refrigeration/" data-goto="refrig">pick a heat pump for this load</a></p>
+  </section>
+
+  <!-- WATER SERVICES -->
+  <section class="section" id="section-water" aria-labelledby="water-h1">
+    <div class="shero" id="water-hero" data-hero="water">
+      <div class="stage">
+        <div class="fallback" aria-hidden="true"></div>
+        <canvas id="water-hero-c" aria-hidden="true"></canvas>
+        <div class="shade" aria-hidden="true"></div>
+        <div class="tags" id="water-tags" aria-hidden="true"></div>
+        <div class="progressline" aria-hidden="true"><i id="water-hero-p"></i></div>
+        <div class="copy"><div class="beat on" id="water-beat">
+          <p class="split l">Design the</p>
+          <p class="split r"><span>water</span><span>services</span></p>
+        </div></div>
+        <div class="scrollcue" id="water-cue" aria-hidden="true">Scroll<i></i></div>
+      </div>
+    </div>
+    <ol class="crumbs" aria-label="Breadcrumb"><li><a href="/" data-goto="home">Home</a></li><li><a href="/water-services/" aria-current="page">Water Services</a></li></ol>
+    <header class="page grain">
+      <img src="/img/water.jpg" width="2016" height="864" alt="Polished copper water services pipework with brass compression fittings and chrome lever valves in a building riser" loading="eager" decoding="async">
+      <div class="txt">
+        <p class="eyebrow">Water Services &middot; Sheet 02</p>
+        <h1 id="water-h1">Pipe Sizing</h1>
+        <p class="sub">Flow rate in, velocity and Pa/m out — circular or rectangular, metric or imperial. Limits from CIBSE, the Irish TGDs, British Standards or your own company rules. Demand from BS 8558 loading units if you don't have a flow yet.</p>
+      </div>
+    </header>
+    <div id="ws-container"></div>
+    <p class="note">
+      <b>Method:</b> Darcy-Weisbach + Colebrook-White (laminar below Re 2300 uses f=64/Re). Rectangular sections use hydraulic diameter for the friction calc.
+      Roughness values are typical starting points — verify against your project spec.
+    </p>
+    <div class="panel upsell">
+      <span class="tag">Pro</span>
+      <h3 style="margin:8px 0 6px;">Calc sheet PDF for Pipe Pressure Drop</h3>
+      <p class="note" style="margin:0 0 4px;">Pro turns this into a signed-off calc sheet: project, reference, revision and engineer on the header, all inputs and results, method and source. Save it to the design file.</p>
+      <a class="segbtn active" href="/pro/" data-goto="pro" style="margin-top:8px;">Unlock Pro - &euro;10 once</a>
+    </div>
+    <div class="refs">
+      <span class="lbl">Further reading (CIBSE)</span>
+      <a href="https://www.cibse.org/knowledge-research/knowledge-portal/guide-g-public-health-and-plumbing-engineering-2014" target="_blank" rel="noopener">Guide G: Public Health and Plumbing Engineering — water services design</a>
+      <a href="https://www.cibse.org/knowledge-research/knowledge-portal/guide-c-reference-data-2007/" target="_blank" rel="noopener">Guide C: Reference Data — pipe sizing spreadsheets &amp; fluid properties</a>
+    </div>
+    <p class="related">Related: <a href="/heating/" data-goto="heating">heat loss for the load</a> <a href="/ventilation/" data-goto="ventilation">duct sizing (same engine, air)</a></p>
+  </section>
+
+  <!-- VENTILATION -->
+  <section class="section" id="section-ventilation" aria-labelledby="vent-h1">
+    <div class="shero" id="vent-hero" data-hero="vent">
+      <div class="stage">
+        <div class="fallback" aria-hidden="true"></div>
+        <canvas id="vent-hero-c" aria-hidden="true"></canvas>
+        <div class="shade" aria-hidden="true"></div>
+        <div class="tags" id="vent-tags" aria-hidden="true"></div>
+        <div class="progressline" aria-hidden="true"><i id="vent-hero-p"></i></div>
+        <div class="copy"><div class="beat on" id="vent-beat">
+          <p class="split l">Design the</p>
+          <p class="split r"><span>ventilation</span><span>services</span></p>
+        </div></div>
+        <div class="scrollcue" id="vent-cue" aria-hidden="true">Scroll<i></i></div>
+      </div>
+    </div>
+    <ol class="crumbs" aria-label="Breadcrumb"><li><a href="/" data-goto="home">Home</a></li><li><a href="/ventilation/" aria-current="page">Ventilation</a></li></ol>
+    <header class="page grain">
+      <img src="/img/ventilation.jpg" width="2016" height="864" alt="Galvanised steel spiral and rectangular ductwork with flanged joints and dampers hung in a commercial ceiling void" loading="eager" decoding="async">
+      <div class="txt">
+        <p class="eyebrow">Ventilation &middot; Sheet 03</p>
+        <h1 id="vent-h1">Duct Sizing</h1>
+        <p class="sub">Flow rate in, velocity and Pa/m out — circular, rectangular or flat oval, metric or imperial. Limits from CIBSE, the Irish TGDs, British Standards or your own company rules. CO₂ build-up and AHU coil load below.</p>
+      </div>
+    </header>
+    <div id="vt-container"></div>
+    <p class="note">
+      <b>Method:</b> Darcy-Weisbach + Colebrook-White. Rectangular ducts use hydraulic diameter (2ab/(a+b)) for the friction calc — a good approximation for most aspect ratios; very flat/elongated ducts want CIBSE Guide C's additional aspect-ratio correction, not yet included.
+    </p>
+    <div class="panel upsell">
+      <span class="tag">Pro</span>
+      <h3 style="margin:8px 0 6px;">Calc sheet PDF for Duct Sizer</h3>
+      <p class="note" style="margin:0 0 4px;">Pro turns this into a signed-off calc sheet: project, reference, revision and engineer on the header, all inputs and results, method and source. Save it to the design file.</p>
+      <a class="segbtn active" href="/pro/" data-goto="pro" style="margin-top:8px;">Unlock Pro - &euro;10 once</a>
+    </div>
+    <div class="refs">
+      <span class="lbl">Further reading (CIBSE)</span>
+      <a href="https://www.cibse.org/knowledge-research/knowledge-portal/guide-b2-ventilation-and-ductwork-2016/" target="_blank" rel="noopener">Guide B2: Ventilation and Ductwork</a>
+      <a href="https://www.cibse.org/knowledge-research/knowledge-portal/guide-c-reference-data-2007/" target="_blank" rel="noopener">Guide C: Reference Data — duct sizing spreadsheets</a>
+    </div>
+
+    <h2 class="sec" id="co2">CO₂ build-up (indoor air quality)</h2>
+    <div class="panel">
+      <div class="grid">
+        <div class="field"><label for="co2-vol">Room volume</label><input type="number" inputmode="decimal" id="co2-vol" value="100" step="any"><span class="unit-tag">m³</span></div>
+        <div class="field"><label for="co2-occ">Number of occupants</label><input type="number" inputmode="decimal" id="co2-occ" value="5" step="any"><span class="unit-tag">ppl</span></div>
+        <div class="field"><label for="co2-activity">Occupant activity level</label>
+          <select id="co2-activity">
+            <option value="0.0037">Seated, quiet - 1.0 met (0.0037 L/s)</option>
+            <option value="0.0046" selected>Office work - 1.2 met (0.0046 L/s)</option>
+            <option value="0.0061">Standing, light work - 1.6 met (0.0061 L/s)</option>
+            <option value="0.0076">Walking / moderate work - 2.0 met (0.0076 L/s)</option>
+            <option value="0.0114">Exercise - 3.0 met (0.0114 L/s)</option>
+            <option value="0.0152">Heavy exercise - 4.0 met (0.0152 L/s)</option>
+          </select>
+        </div>
+        <div class="field"><label for="co2-ach">Air changes per hour (ACH)</label><input type="number" inputmode="decimal" id="co2-ach" value="2" step="any"><span class="unit-tag">/hr</span></div>
+        <div class="field"><label for="co2-out">Outdoor background CO₂</label><input type="number" inputmode="decimal" id="co2-out" value="420" step="any"><span class="unit-tag">ppm</span></div>
+      </div>
+      <div class="readout" style="margin-top:14px;">
+        <div class="cell"><div class="k">Steady-state conc.</div><div class="v amber" id="co2-out-steady">–</div></div>
+        <div class="cell"><div class="k">Time to 95% saturation</div><div class="v cyan" id="co2-out-t95">–</div></div>
+      </div>
+      <div class="flowviz" style="padding-top:14px;"><svg viewBox="0 0 640 260" width="100%" height="240" id="co2-viz" role="img" aria-label="CO2 concentration against time"></svg></div>
+      <p class="note"><b>Model:</b> C(t) = C<sub>out</sub> + (G/Q)×(1−e<sup>−ACH·t</sup>). G = occupants × activity rate. Q = ACH × volume. Assumes a well-mixed room that starts at the outdoor level, with constant emission and air change. CO₂ rates: Persily &amp; de Jonge (2017), Indoor Air, Table 4, adult 30–40 years (use a lower rate for children). CO₂ is an indicator of fresh air per person, not a health limit: BS EN 16798-1 Annex B uses roughly 550 / 800 / 1350 ppm above outdoor for categories I / II / III, and the HSE treats a steady reading above 1500 ppm as poor ventilation. The Irish requirement is the air rate itself: TGD F 2019 §1.3.1.7, 10 l/s per person in buildings other than dwellings.</p>
+    </div>
+
+    <h2 class="sec" id="ahu">AHU thermal load (simplified)</h2>
+    <div class="warnbox"><b>Scope note:</b> this is a simplified sensible + latent coil-load estimate using standard psychrometric approximations (Magnus formula for saturation vapour pressure) — it's a sanity-check tool, not a replacement for full psychrometric AHU selection software. Required supply temperature is capped at your min/max supply limits; if the load can't be met within those limits at this airflow, the tool flags it rather than silently exceeding your caps.</div>
+    <div class="panel">
+      <div class="grid">
+        <div class="field"><label for="ahu-vol">Room volume</label><input type="number" inputmode="decimal" id="ahu-vol" value="500" step="any"><span class="unit-tag">m³</span></div>
+        <div class="field"><label for="ahu-ach">Ventilation ACH</label><input type="number" inputmode="decimal" id="ahu-ach" value="2" step="any"><span class="unit-tag">/hr</span></div>
+        <div class="field"><label for="ahu-load">Internal heat load (+heating / −cooling)</label><input type="number" inputmode="decimal" id="ahu-load" value="5" step="any"><span class="unit-tag">kW</span></div>
+        <div class="field"><label for="ahu-hreff">Heat recovery efficiency (η)</label><input type="number" inputmode="decimal" id="ahu-hreff" value="0.7" step="any" min="0" max="1"></div>
+        <div class="field"><label><input type="checkbox" id="ahu-hrmoisture" style="width:auto;margin-right:6px;">HR transfers moisture (enthalpy wheel)</label></div>
+        <div class="field"><label for="ahu-troom">Room temperature</label><input type="number" inputmode="decimal" id="ahu-troom" value="21" step="any"><span class="unit-tag">°C</span></div>
+        <div class="field"><label for="ahu-rhroom">Room target RH</label><input type="number" inputmode="decimal" id="ahu-rhroom" value="50" step="any"><span class="unit-tag">%</span></div>
+        <div class="field"><label for="ahu-tsupmin">Min supply temp</label><input type="number" inputmode="decimal" id="ahu-tsupmin" value="14" step="any"><span class="unit-tag">°C</span></div>
+        <div class="field"><label for="ahu-tsupmax">Max supply temp</label><input type="number" inputmode="decimal" id="ahu-tsupmax" value="35" step="any"><span class="unit-tag">°C</span></div>
+        <div class="field"><label for="ahu-tout">Outdoor temp</label><input type="number" inputmode="decimal" id="ahu-tout" value="-5" step="any"><span class="unit-tag">°C</span></div>
+        <div class="field"><label for="ahu-rhout">Outdoor RH</label><input type="number" inputmode="decimal" id="ahu-rhout" value="80" step="any"><span class="unit-tag">%</span></div>
+      </div>
+      <div class="readout" style="margin-top:14px;">
+        <div class="cell"><div class="k">Ventilation airflow</div><div class="v amber" id="ahu-out-flow">–</div></div>
+        <div class="cell"><div class="k">Supply air temp (after coil)</div><div class="v" id="ahu-out-tsup">–</div></div>
+        <div class="cell"><div class="k">Sensible coil load</div><div class="v amber" id="ahu-out-sens">–</div></div>
+        <div class="cell"><div class="k">Latent coil load</div><div class="v cyan" id="ahu-out-lat">–</div></div>
+        <div class="cell"><div class="k">Total coil load</div><div class="v" id="ahu-out-total">–</div></div>
+      </div>
+      <div id="ahu-out-warn"></div>
+      <p class="note"><b>Method:</b> ventilation airflow Q=ACH×Volume/3600. Air after heat recovery: T₁=T<sub>out</sub>+η(T<sub>room</sub>−T<sub>out</sub>). Required supply temp solved from the internal load at this airflow, clamped to your min/max. Sensible load=ṁ·c<sub>p</sub>·(T<sub>supply</sub>−T₁). Latent load uses humidity ratios (Magnus approximation) between outdoor-after-HR air and room target RH.</p>
+    </div>
+    <p class="related">Related: <a href="/refrigeration/" data-goto="refrig">find an AHU for this airflow</a> <a href="/water-services/" data-goto="water">pipe sizing (same engine, water)</a></p>
+  </section>
+
+  <!-- REFRIGERATION -->
+  <section class="section" id="section-refrig" aria-labelledby="refrig-h1">
+    <div class="shero" id="refrig-hero" data-hero="refrig">
+      <div class="stage">
+        <div class="fallback" aria-hidden="true"></div>
+        <canvas id="refrig-hero-c" aria-hidden="true"></canvas>
+        <div class="shade" aria-hidden="true"></div>
+        <div class="tags" id="refrig-tags" aria-hidden="true"></div>
+        <div class="progressline" aria-hidden="true"><i id="refrig-hero-p"></i></div>
+        <div class="copy"><div class="beat on" id="refrig-beat">
+          <p class="split l">Design the</p>
+          <p class="split r"><span>heat pumps</span><span>&amp; AHUs</span></p>
+        </div></div>
+        <div class="scrollcue" id="refrig-cue" aria-hidden="true">Scroll<i></i></div>
+      </div>
+    </div>
+    <ol class="crumbs" aria-label="Breadcrumb"><li><a href="/" data-goto="home">Home</a></li><li><a href="/refrigeration/" aria-current="page">Refrigeration &amp; Heat Pumps</a></li></ol>
+    <header class="page grain">
+      <img src="/img/refrig.jpg" width="2016" height="864" alt="Air-cooled chiller and monobloc heat pump units on a commercial rooftop plant deck at dusk" loading="eager" decoding="async">
+      <div class="txt">
+        <p class="eyebrow">Refrigeration &amp; Heat Pumps &middot; Sheet 04</p>
+        <h1 id="refrig-h1">Heat Pump / AHU / Chiller Duty</h1>
+        <p class="sub">Pick what you're sizing first — the right fields show up for it. Then match the load against real Irish supplier ranges.</p>
+      </div>
+    </header>
+
+    <div class="warnbox"><b>Scope note:</b> this doesn't model actual refrigerant properties (P‑h enthalpy data for R32/R410A/R290 etc. is proprietary/complex and varies by manufacturer selection software) — it works off duty and COP/EER, which covers most day-to-day sizing checks. If you want true refrigerant-side mass flow, that needs a manufacturer's selection tool.</div>
+
+    <div class="panel">
+      <h2>What are you sizing?</h2>
+      <div class="segrow">
+        <div class="seg" id="rf-seg-basis">
+          <button class="segbtn" type="button" data-val="heatpump">Heat Pumps</button>
+          <button class="segbtn" type="button" data-val="ahu">Air Handling Units</button>
+          <button class="segbtn" type="button" data-val="accond">AC Units</button>
+        </div>
+      </div>
+      <p class="note">AC Units covers chillers, VRF, and HVRF (hydro VRF) together — each row in the finder below is clearly labeled with which type it is.</p>
+    </div>
+
+    <div id="rf-steps" style="display:none;">
+      <div class="panel">
+        <h2>1 · Load</h2>
+        <div class="grid">
+          <div class="field">
+            <label for="rf-load">Load</label>
+            <input type="number" inputmode="decimal" id="rf-load" value="10" step="any">
+            <select id="rf-load-unit" class="unit-select" aria-label="Load unit"></select>
+          </div>
+        </div>
+        <p class="note" id="rf-load-note">Enter capacity in kW, available/required pressure in kPa (accounting for fittings, bends etc. in the run), or a flow rate — this feeds the finder below and, if in kW, the electrical calc.</p>
+      </div>
+
+      <div class="panel vizpanel pass" id="rf-vizpanel" style="display:none;">
+        <div class="viz3d" id="rf-viz"></div>
+        <div class="verdict" id="rf-verdict"><span class="dot"></span><div class="vtext"><b id="rf-verdict-h">Refrigeration cycle</b><span id="rf-verdict-s"></span></div></div>
+        <ul class="fixes" id="rf-fixes" style="display:none;"></ul>
+      </div>
+      <div class="panel" id="rf-panel-elec" style="display:none;">
+        <h2>2 · Electrical input</h2>
+        <div class="segrow">
+          <div class="seg" id="rf-seg-mode">
+            <button class="segbtn active" type="button" data-val="heating">Heating (COP)</button>
+            <button class="segbtn" type="button" data-val="cooling">Cooling (EER)</button>
+          </div>
+        </div>
+        <div class="grid">
+          <div class="field"><label id="rf-lbl-duty2" for="rf-duty2">Duty (kW)</label><input type="number" inputmode="decimal" id="rf-duty2" value="10" step="any"><span class="unit-tag">kW</span></div>
+          <div class="field"><label id="rf-lbl-cop" for="rf-cop">COP</label><input type="number" inputmode="decimal" id="rf-cop" value="3.5" step="any"></div>
+        </div>
+        <p class="note" id="rf-eer-warn">Enter as a dimensionless ratio (kW output ÷ kW input) — e.g. a typical value is 3–4, same basis as COP. <b>Not</b> the imperial EER rating some nameplates show (BTU/hr per W, often 10–20) — that's a different unit and will overstate this by roughly 3.4×. Divide a BTU/hr/W nameplate EER by 3.412 to get the dimensionless figure this field wants.</p>
+        <div class="readout" style="margin-top:14px;">
+          <div class="cell"><div class="k">Electrical input</div><div class="v amber" id="rf-out-elec">–</div></div>
+          <div class="cell"><div class="k" id="rf-out-other-label">Evaporator (source) duty</div><div class="v cyan" id="rf-out-other">–</div></div>
+        </div>
+        <p class="note">Duty above is auto-filled from Step 1 when you enter kW — overwrite freely if you're working a different number here.</p>
+      </div>
+
+      <div class="panel">
+        <h2 id="rf-finder-heading">3 · Find a real unit for this load (Ireland suppliers)</h2>
+        <div class="warnbox"><b>How this works:</b> this isn't a live catalogue search - it's a reference table of five real ranges per category, sold and supported in Ireland, filtered against the load you enter. Every product page and datasheet link was opened and checked on 17 September 2026 and points at the manufacturer's own document. Ranges are the nominal figures on those datasheets; always confirm the exact model and its capacity at your design temperatures before specifying it.</div>
+        <p id="uf-summary" style="margin:12px 0 0;"></p>
+        <div class="tscroll">
+        <table class="apptable" id="uf-table" style="margin-top:14px;">
+          <thead><tr><th>Range</th><th>Product / Supplier</th><th>Match</th><th>Product page</th><th>Datasheet</th></tr></thead>
+          <tbody id="uf-tbody"></tbody>
+        </table>
+        </div>
+        <p class="note" id="uf-kpa-note" style="display:none;">kPa entries aren't matched against a capacity range (that's a fan/pump pressure figure, not a duty) — switch to kW or a flow rate to filter the table, or use this pressure figure directly against the datasheet's fan/pump curve once you've picked a candidate.</p>
+        <div class="panel" id="uf-custom" style="margin:18px 0 0;border-left:3px solid var(--cyan);">
+          <h3 style="margin:0 0 6px;">None of these fit? Search for an alternative</h3>
+          <p class="note" style="margin:0 0 10px;">Type a product type or brand. The buttons build a search that includes your load, so the results are already in the right size band.</p>
+          <div class="field"><label for="uf-search">Product type, brand or model</label><input type="text" id="uf-search" placeholder="e.g. air source heat pump" autocomplete="off"></div>
+          <div id="uf-search-links" style="margin-top:12px;"></div>
+        </div>
+      </div>
+
+      <p class="note"><b>Method:</b> Heating: electrical input = Q<sub>heat</sub>/COP, source-side duty = Q<sub>heat</sub> − input. Cooling: electrical input = Q<sub>cool</sub>/EER(dimensionless), heat rejected = Q<sub>cool</sub> + input.</p>
+      <div class="panel upsell">
+        <span class="tag">Pro</span>
+        <h3 style="margin:8px 0 6px;">Calc sheet PDF for Plant Duty</h3>
+        <p class="note" style="margin:0 0 4px;">Pro turns this into a signed-off calc sheet: project, reference, revision and engineer on the header, all inputs and results, method and source. Save it to the design file.</p>
+        <a class="segbtn active" href="/pro/" data-goto="pro" style="margin-top:8px;">Unlock Pro - &euro;10 once</a>
+      </div>
+      <div class="refs">
+        <span class="lbl">Further reading (CIBSE)</span>
+        <a href="https://www.cibse.org/knowledge-research/knowledge-portal/guide-b3-air-conditioning-and-refrigeration-2016-pdf" target="_blank" rel="noopener">Guide B3: Air Conditioning and Refrigeration</a>
+      </div>
+    </div>
+    <p class="related">Related: <a href="/heating/" data-goto="heating">work out the heat loss first</a> <a href="/ventilation/" data-goto="ventilation">AHU coil load</a></p>
+  </section>
+
+  <!-- PRO -->
+  <section class="section" id="section-pro" aria-labelledby="pro-h1">
+    <ol class="crumbs" aria-label="Breadcrumb"><li><a href="/" data-goto="home">Home</a></li><li><a href="/pro/" aria-current="page">Pro</a></li></ol>
+    <header class="page grain">
+      <img src="/img/pro.jpg" width="2016" height="864" alt="Engineer's desk at night with calculation sheets, a rolled services drawing, scale rule and pencil under a desk lamp" loading="eager" decoding="async">
+      <div class="txt">
+        <p class="eyebrow">Pro</p>
+        <h1 id="pro-h1">Free to use. &euro;10 to make it yours.</h1>
+        <p class="sub">Every calculator stays free, forever, for everyone. Pro is a one-off &euro;10 that unlocks the parts you'd actually put in a design file - no subscription, no account, one licence key.</p>
+      </div>
+    </header>
+
+    <div class="panel" id="pro-status-panel">
+      <div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap;">
+        <span class="tag" id="pro-status-tag">Free</span>
+        <span id="pro-status-text" style="color:var(--muted);font-size:14px;">Pro not active on this device.</span>
+        <button class="back" type="button" id="pro-deactivate" style="display:none;margin-left:auto;">Deactivate on this device</button>
+      </div>
+    </div>
+
+    <div class="cardgrid">
+      <div class="card" style="border-color:var(--amber);">
+        <span class="tag">&euro;10 once, yours for life</span>
+        <h3>Individual</h3>
+        <ul style="margin:0 0 14px;padding-left:18px;color:var(--muted);font-size:13px;line-height:1.9;">
+          <li>PDF calc sheets - project, ref, rev, engineer on the header, all inputs and results, method cited</li>
+          <li>Install as an app on phone or desktop, works offline on site</li>
+          <li>Saved projects and batch / schedule mode (rolling out this month)</li>
+          <li>Your own defaults - roughness, U-values, velocity limits</li>
+          <li>Every new calculator added, no extra charge</li>
+        </ul>
+        <button class="segbtn active" type="button" data-buy="individual">Buy Pro - &euro;10</button>
+      </div>
+      <div class="card">
+        <span class="tag">&euro;100 once, 16 seats</span>
+        <h3>Team</h3>
+        <ul style="margin:0 0 14px;padding-left:18px;color:var(--muted);font-size:13px;line-height:1.9;">
+          <li>Everything in Individual, for up to 16 engineers</li>
+          <li>One key for the office - activate on each device, manage seats in Lemon Squeezy</li>
+          <li>Invoice with VAT for the company accounts</li>
+        </ul>
+        <button class="segbtn active" type="button" data-buy="team">Buy Team - &euro;100</button>
+      </div>
+    </div>
+    <p class="note" style="margin-top:10px;">Checkout by Lemon Squeezy: card, PayPal, Apple Pay. VAT handled. Your licence key arrives by email straight away - paste it below.</p>
+
+    <div class="panel" style="margin-top:20px;">
+      <h2>Already have a key?</h2>
+      <div class="grid">
+        <div class="field" style="grid-column:span 2;">
+          <label for="pro-key">Licence key</label>
+          <input type="text" id="pro-key" placeholder="XXXXXXXX-XXXXXXXX-XXXXXXXX-XXXXXXXX" autocomplete="off" spellcheck="false">
+        </div>
+      </div>
+      <button class="segbtn active" type="button" id="pro-activate" style="margin-top:14px;">Activate Pro on this device</button>
+      <p class="note" id="pro-msg" style="display:none;margin-top:10px;" aria-live="polite"></p>
+    </div>
+
+    <div class="panel" style="margin-top:20px;" id="pro-header-panel">
+      <h2>Calc sheet header</h2>
+      <p class="note" style="margin-top:0;">Printed on every Pro PDF. Saved on this device only - never sent anywhere.</p>
+      <div class="grid">
+        <div class="field"><label for="cs-project">Project</label><input type="text" id="cs-project" placeholder="e.g. Galway Clinic Phase 2"></div>
+        <div class="field"><label for="cs-ref">Reference / drawing no.</label><input type="text" id="cs-ref" placeholder="e.g. M-CALC-014"></div>
+        <div class="field"><label for="cs-eng">Engineer</label><input type="text" id="cs-eng" placeholder="Your name"></div>
+        <div class="field"><label for="cs-rev">Revision</label><input type="text" id="cs-rev" placeholder="P01"></div>
+      </div>
+    </div>
+
+    <div class="panel" style="margin-top:20px;">
+      <h2>Get told when new calculators drop</h2>
+      <p class="note" style="margin-top:0;">Pump head &amp; NPSH, fan laws, expansion vessel sizing and cable fill are next. One email per release, nothing else.</p>
+      <form name="pro-interest" method="POST" action="/" data-netlify="true" netlify-honeypot="bot-field" id="tk-form">
+        <input type="hidden" name="form-name" value="pro-interest">
+        <p style="display:none;"><label>Leave this empty: <input type="text" name="bot-field"></label></p>
+        <div class="grid">
+          <div class="field" style="grid-column:span 2;">
+            <label for="tk-email">Email</label>
+            <input type="email" name="email" id="tk-email" placeholder="you@company.com" required autocomplete="email">
+          </div>
+        </div>
+        <input type="hidden" name="interest" id="tk-interest" value="general">
+        <button type="submit" class="segbtn active" id="tk-submit" style="margin-top:14px;">Notify me</button>
+        <p class="note" id="tk-confirm" style="display:none;color:#6fe3a3;">Thanks - you're on the list.</p>
+        <p class="note" id="tk-error" style="display:none;color:var(--danger);">That didn't send - try again in a moment.</p>
+      </form>
+    </div>
+  </section>
+
+  <footer class="site">
+    <div class="cols">
+      <div>
+        <h4>bsmadeezbyjez</h4>
+        <p style="margin:0 0 8px;">Free building services engineering calculators, made in Galway. Standard CIBSE methods with the source cited on every sheet.</p>
+        <p style="margin:0;">This site supports design; it doesn't sign it off. Check every number against the relevant code.</p>
+      </div>
+      <div>
+        <h4>Calculators</h4>
+        <ul>
+          <li><a href="/heating/" data-goto="heating">Space heat loss</a></li>
+          <li><a href="/water-services/" data-goto="water">Pipe sizing &amp; loading units</a></li>
+          <li><a href="/ventilation/" data-goto="ventilation">Duct sizing</a></li>
+          <li><a href="/ventilation/#co2" data-goto="ventilation">CO₂ build-up</a></li>
+          <li><a href="/ventilation/#ahu" data-goto="ventilation">AHU coil load</a></li>
+          <li><a href="/refrigeration/" data-goto="refrig">Heat pump, AHU &amp; chiller duty</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Site</h4>
+        <ul>
+          <li><a href="/" data-goto="home">Home</a></li>
+          <li><a href="/pro/" data-goto="pro">Pro — &euro;10 once</a></li>
+          <li><a href="/pro/#tk-form" data-goto="pro">New calculator alerts</a></li>
+          <li><a href="/sitemap.xml">Sitemap</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal">
+      <span>&copy; <span id="yr">2026</span> bsmadeezbyjez.com</span>
+      <span>Built with the CIBSE Guides A, B, C and G, BS EN 12831 principles, BS 8558 and TGD L 2022.</span>
+    </div>
+  </footer>
+</main>
