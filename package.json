@@ -1,0 +1,1 @@
+{"name":"bsmadeezbyjez","private":true,"type":"module","scripts":{"build":"node build.mjs"},"dependencies":{"lightningcss":"^1","terser":"^5"}}
