@@ -1,0 +1,96 @@
+<title>{{TITLE}}</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@300;400;500;600&display=swap">
+<style>
+:root{
+  color-scheme:dark;
+  --night:#080a0c;--ink:#e8ecee;--muted:#8f9ba2;--line:#222c33;
+  --paper:#e7e4de;--pink:#141618;--pmuted:#5d615f;--pline:#c9c4bb;
+  --display:"Archivo","Arial Narrow",Arial,sans-serif;
+  --body:"IBM Plex Sans","Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;
+  --ease:cubic-bezier(.2,.7,.2,1);
+  --gut:clamp(16px,3.2vw,44px);
+}
+*{box-sizing:border-box}
+html{background:var(--night)}
+body{background:var(--night);color:var(--ink);font:15px/1.55 var(--body);margin:0}
+.wide{font-family:var(--display);font-stretch:125%;font-weight:450;letter-spacing:-.02em}
+.eyebrow{font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#8a8e8b}
+.nav{position:fixed;left:0;right:0;top:0;z-index:40;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:calc(env(safe-area-inset-top,0px) + 14px) var(--gut) 14px;font-size:12px;transition:background .4s;border-bottom:1px solid transparent}
+.nav.solid{background:rgba(8,10,12,.72);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom-color:var(--line)}
+.nav a{color:var(--ink);text-decoration:none}
+.nav .brand{font-family:var(--display);font-stretch:125%;font-weight:500;font-size:15px;letter-spacing:-.01em}
+.nav .cta{border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:5px 12px}
+.hero{position:relative;height:420vh;background:#05070a}
+.hero .stage{position:sticky;top:0;height:100svh;min-height:520px;overflow:hidden}
+.hero canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.hero .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,7,10,.5) 0%,rgba(5,7,10,0) 22%,rgba(5,7,10,0) 66%,rgba(5,7,10,.6) 100%);pointer-events:none}
+.hero .copy{position:absolute;inset:0;pointer-events:none}
+.beat{position:absolute;inset:0;opacity:0;transition:opacity .7s var(--ease)}
+.beat.on{opacity:1}
+.split{position:absolute;margin:0;font-size:clamp(40px,7.4vw,118px);line-height:.92;color:#f3f5f6;text-shadow:0 2px 40px rgba(0,0,0,.35)}
+.split.l{left:var(--gut);top:22%}
+.split.r{right:var(--gut);bottom:15%;text-align:right}
+.split span{display:block}
+.scrollcue{position:absolute;left:50%;bottom:18px;transform:translateX(-50%);font-family:var(--mono);font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:rgba(255,255,255,.55);display:flex;flex-direction:column;align-items:center;gap:8px;transition:opacity .4s}
+.scrollcue i{width:1px;height:34px;background:linear-gradient(rgba(255,255,255,.7),transparent);animation:cue 2s ease-in-out infinite}
+@keyframes cue{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+.progressline{position:absolute;left:var(--gut);right:var(--gut);top:calc(env(safe-area-inset-top,0px) + 56px);height:1px;background:rgba(255,255,255,.12)}
+.progressline i{display:block;height:100%;width:0;background:rgba(255,255,255,.7)}
+#tags{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.tag{position:absolute;left:0;top:0;opacity:0;font-family:var(--mono);font-size:11px;line-height:1.35;color:#fff;white-space:nowrap;padding:6px 9px 6px 12px;background:rgba(8,11,13,.62);border:1px solid rgba(255,255,255,.18);border-radius:6px;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);margin:-14px 0 0 10px;transition:opacity .25s}
+.tag::before{content:"";position:absolute;left:-10px;top:13px;width:8px;height:8px;border-radius:50%;background:#fff;box-shadow:0 0 0 3px rgba(255,255,255,.18)}
+.tag.flip{padding:6px 12px 6px 9px}.tag.flip::before{left:auto;right:-10px}
+.tag b{display:block;font-weight:500}
+.tag span{display:block;color:rgba(232,236,238,.7)}
+@media (max-width:640px){.split.l{top:16%}.split.r{bottom:30%}.tag{font-size:10px;padding:4px 7px 4px 9px}.tag span{display:none}}
+.after{background:var(--paper);color:var(--pink);padding:88px var(--gut) 96px}
+.after h2{font-size:clamp(28px,4vw,52px);line-height:1.02;margin:14px 0 18px;max-width:22ch;text-wrap:balance}
+.after p{color:var(--pmuted);max-width:60ch;margin:0}
+.after .src{margin-top:26px;padding-top:16px;border-top:1px solid var(--pline);font-size:12.5px;color:var(--pmuted);max-width:90ch}
+.fallback{position:absolute;inset:0;background:radial-gradient(120% 90% at 70% 30%,#1c2530,#06080a)}
+</style>
+
+<nav class="nav" id="nav"><a class="brand" href="#">bsmadeezbyjez</a><a class="cta" href="#next">{{CTA}}</a></nav>
+
+<section class="hero" id="hero" aria-label="Introduction">
+  <div class="stage">
+    <div class="fallback" aria-hidden="true"></div>
+    <canvas id="hero-c" aria-hidden="true"></canvas>
+    <div class="shade"></div>
+    <div id="tags" aria-hidden="true"></div>
+    <div class="progressline" aria-hidden="true"><i id="hero-p"></i></div>
+    <div class="copy">
+      <div class="beat on">
+        <h1 class="split l wide"><span>Design the</span></h1>
+        <div class="split r wide" aria-hidden="true">{{RIGHT}}</div>
+      </div>
+    </div>
+    <div class="scrollcue" id="cue" aria-hidden="true">Scroll<i></i></div>
+  </div>
+</section>
+
+<section class="after" id="next">
+  <div class="eyebrow">{{EYEBROW}}</div>
+  <h2 class="wide">{{H2}}</h2>
+  <p>{{P}}</p>
+  <div class="src">{{SRC}}</div>
+</section>
+
+<script src="https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.147.0/examples/js/environments/RoomEnvironment.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.147.0/examples/js/shaders/CopyShader.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.147.0/examples/js/shaders/LuminosityHighPassShader.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.147.0/examples/js/postprocessing/EffectComposer.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.147.0/examples/js/postprocessing/ShaderPass.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.147.0/examples/js/postprocessing/RenderPass.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.147.0/examples/js/postprocessing/UnrealBloomPass.js"></script>
+<script>
+(function(){
+/*ENGINE*/
+/*SCENE*/
+})();
+</script>
